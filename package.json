@@ -1,0 +1,17 @@
+{
+  "name": "tripoli",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "@slack/socket-mode": "^2.0.6",
+    "@slack/web-api": "^7.15.0"
+  }
+}
